@@ -21,7 +21,7 @@ Example new syntax:
     `*::arg1::src = VW  `  
 
 Another example of new syntax:  
-`    [INPUTEDITING]`  
+    `[INPUTEDITING]`  
     `PEA::edit2		=	EXCLUDE`  
     `PEA::arg2::exclude	=	VW VW_DRIFT`  
     `PEA::edit3		=	MERGE`  
@@ -31,6 +31,7 @@ Another example of new syntax:
 
 ### 2020-06-10:
 A new key controls the writing of output *haz files now:  
+    `[OUTPUT]`  
     `HAZ_WRITE		=	TRUE`  
 _(commit 5ff3838ab6c78a1402dc85ba44dc9b24e63426aa)_  
 
