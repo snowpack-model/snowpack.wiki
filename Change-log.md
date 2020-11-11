@@ -28,3 +28,7 @@ Another example of new syntax:
     `PEA::arg3::merge	=	PEA_WIND`  
     `PEA::arg3::params	=	VW VW_DRIFT`  
     `PEA::arg3::merge_strategy =	EXPAND_MERGE`  
+
+### 2020-06-05:  
+Syntax change for ini files. BACKUP_DAYS_BETWEEN changed to **SNOW_DAYS_BETWEEN**  
+_(commit 3c1b24245d752dbc04ee437355f0fa98002e94ff)_  
