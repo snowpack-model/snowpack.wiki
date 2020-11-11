@@ -19,3 +19,12 @@ Example new syntax:
     `*::edit1 = COPY  `  
     `*::arg1::dest = VW_DRIFT  `  
     `*::arg1::src = VW  `  
+
+Another example of new syntax:  
+`    [INPUTEDITING]`  
+    `PEA::edit2		=	EXCLUDE`  
+    `PEA::arg2::exclude	=	VW VW_DRIFT`  
+    `PEA::edit3		=	MERGE`  
+    `PEA::arg3::merge	=	PEA_WIND`  
+    `PEA::arg3::params	=	VW VW_DRIFT`  
+    `PEA::arg3::merge_strategy =	EXPAND_MERGE`  
