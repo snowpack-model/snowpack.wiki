@@ -13,6 +13,7 @@ Syntax change for ini files for section [Generators]:
 
 Example old syntax:  
 
+    [GENERATORS]
     TSG::generators			=	CST  
     TSG::cst::value			=	272.15  
     RH::generators			=	HUMIDITY  
@@ -20,10 +21,22 @@ Example old syntax:
 
 Example new syntax:  
 
+    [GENERATORS]
     TSG::generator1			=	CST  
     TSG::arg1::value		=	272.15  
     RH::generator1			=	HUMIDITY  
     RH::arg1::type			=	RH  
+
+Another example:
+
+    [GENERATORS]
+    RH::generator1		=	HUMIDITY
+    RH::arg1::type		=	RH
+
+    ILWR::generator1	=	ALLSKY_LW
+    ILWR::arg1::type	=	Unsworth
+    ILWR::generator2	=	CLEARSKY_LW
+    ILWR::arg2::type	=	Dilley 
 
 
 ### 2020-11-09:  
