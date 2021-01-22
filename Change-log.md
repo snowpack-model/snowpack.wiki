@@ -9,7 +9,8 @@ in [SnowpackAdvanced].
 
 ### 2021-01-13:  
 _(commit: edf254c3bfe4414baca354bd6eace50577c3554e)_
-Syntax change for ini files for section [Generators]:  
+
+1) Syntax change for ini files for section [Generators]:  
 
 Example old syntax:  
 
@@ -38,6 +39,17 @@ Another example:
     ILWR::generator2	=	CLEARSKY_LW
     ILWR::arg2::type	=	Dilley 
 
+2) Syntax change for ini files for section [InputEditing]:  
+
+Arguments to edit elements `KEEP` and `EXCLUDE` requires `params` instead of `keep` and `exclude`. Example old syntax:  
+
+    D17_WIND::edit2		=	KEEP  
+    D17_WIND::arg2::keep	=	VW VW_DRIFT  
+
+Example new syntax:  
+
+    D17_WIND::edit2		=	KEEP  
+    D17_WIND::arg2::params	=	VW VW_DRIFT  
 
 ### 2020-11-09:  
 _(commit ddb01d15f4348fd398bceb9e60cdb7a08f18e95d)_  
